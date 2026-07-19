@@ -1,0 +1,15 @@
+Laboratório — Sessão 2
+Auditoria de Sistemas Linux e Análise Avançada de Logs
+Objetivo: o objetivo deste laboratório foi atuar como analista forense para determinar a origem e o sucesso do ataque, com base na análise de logs de autenticação.
+
+
+
+
+Tarefas
+1. Aceder ao laboratório Intro to Logs para compreender a mecânica dos registos do sistema
+
+
+2. No lab Linux Server Forensics, navegar até à diretoria de logs do servidor comprometido
+
+3. Isolar tentativas falhadas de login
+
